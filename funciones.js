@@ -7,7 +7,7 @@
    const modalRegister = document.getElementById("modal-register");
   const modalLogin = document.getElementById("modal-login");
 
-  const btnRegister = document.querySelector('a[href="#inicio"]'); 
+  const btnRegister = document.querySelector('a[href="#register"]'); 
   const btnLogin = document.querySelector('a[href="#job-gallery"]'); 
 
   const closeRegister = document.querySelector("[data-close-register]");
